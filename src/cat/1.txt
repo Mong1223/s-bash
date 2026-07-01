@@ -1,0 +1,24 @@
+Line 1: This is a sample line.
+Line 2: This line contains a tab character:	Test
+Line 3: Another line with tabs:	Test	Test
+Line 4: Line with trailing whitespace. 
+Line 5: Empty line follows:
+Line 6: Special characters: 
+Line 7: Another non-printable character: 
+
+
+Hello Test Test
+
+
+
+
+
+asddsa
+qwe
+
+
+qweqweqw
+
+
+
+qweqw21
